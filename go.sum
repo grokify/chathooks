@@ -32,8 +32,8 @@ github.com/grokify/commonchat v0.3.19 h1:heDdbJLwkZCpeQd76vu9lwHh3GtjHwHybwp3lp6
 github.com/grokify/commonchat v0.3.19/go.mod h1:R7URb7N5Dsn9Ffa5Quxp5au1ZKsFRew0EOLIjScgER4=
 github.com/grokify/go-glip v0.5.22 h1:GPsVw0PKvwV3LUX+Y6ZdBfhqKJJx8fSRxMRFMuf4+qY=
 github.com/grokify/go-glip v0.5.22/go.mod h1:hlg92jUeKsb2Y+ls24j9qph41DEw4NjR/bun/lrX/d4=
-github.com/grokify/mogo v0.75.0 h1:YVOGu49NWvltMfG9wh3aarRD6CTF7y0llEFU+HU9drc=
-github.com/grokify/mogo v0.75.0/go.mod h1:FLksmFRywriEucyYLAGyub7C0po49Yc/nHc9q9gX67w=
+github.com/grokify/mogo v0.76.1 h1:d/BwsJoP9tNgb50/238iUUjly3XSJtqJIapN8U1c4oQ=
+github.com/grokify/mogo v0.76.1/go.mod h1:myaj6eD+lz7XC96IsrOooQo+eeXZHa7g8UBN3CY+Mtc=
 github.com/grokify/sogo v0.16.0 h1:vRpfpJ2aI3iRHIkf9uBAJzmBExqxop1eYO6ttoBfoT4=
 github.com/grokify/sogo v0.16.0/go.mod h1:pUjZDDpUoxb4d2hJDTfIDirFldUVuDIgmGJLo/C4vPg=
 github.com/huandu/xstrings v1.6.3 h1:7997PcI0mYC9uPNBJ7udg/KrdJh1GhJid8f2tzKFHYQ=
